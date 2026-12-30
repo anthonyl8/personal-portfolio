@@ -1,0 +1,12 @@
+.content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  justify-content: space-between;
+
+  > ul {
+    display: flex;
+    gap: 32px;
+  }
+}

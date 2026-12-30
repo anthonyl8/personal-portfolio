@@ -1,13 +1,13 @@
-import visierLogo from '../assets/visier-logo.jpeg';
-import excelarLogo from '../assets/excelar-logo.jpeg';
-import ubcuasLogo from '../assets/ubcuas-logo.jpeg';
+import visierLogo from '../assets/visier-logo.webp';
+import excelarLogo from '../assets/excelar-logo.webp';
+import ubcuasLogo from '../assets/ubcuas-logo.webp';
 
 const experiences = [
   {
     logo: visierLogo,
     companyName: 'Visier Inc.',
     role: 'Software Engineer Intern',
-    description: "Constructed the Visier Planning integration with Vee, Visier's AI assistant, so that Vee can answer questions about user plans. Engineered a download / upload plan data API endpoint workflow to allow users to download and upload plan data in a round-trip compatible CSV format.",
+    description: "Enabled Visier's AI assistant to answer questions about users' Planning app data, and built API endpoints to download plan data as CSV or JSON Lines and re-upload it as CSV",
     startDate: 'May 2026',
     endDate: 'Dec 2026',
   },
@@ -15,7 +15,7 @@ const experiences = [
     logo: excelarLogo,
     companyName: 'Excelar Technologies',
     role: 'Software Engineer Intern',
-    description: 'Description 1',
+    description: "Built a healthcare platform's patient data ETL importer and Python SDK for external systems to send and receive data",
     startDate: 'Jan 2026',
     endDate: 'Apr 2026',
   },
@@ -23,7 +23,7 @@ const experiences = [
     logo: ubcuasLogo,
     companyName: 'UBC Uncrewed Aircraft Systems',
     role: 'Software Developer',
-    description: 'Description 2',
+    description:'Building onboard mapping and ground communications software for autonomous drones',
     startDate: 'Sep 2025',
     endDate: 'Present',
   },

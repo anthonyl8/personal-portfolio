@@ -1,0 +1,60 @@
+.hero {
+  padding-top: var(--nav-height);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  > .content {
+    flex-wrap: wrap-reverse;
+    gap: 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    > .intro {
+      flex: 1 1 22rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+
+      > h1 {
+        font-size: clamp(2rem, 10vw, 6rem);
+        line-height: 1.1;
+      }
+
+      .subtitle {
+        font-weight: bold;
+      }
+
+      p {
+        line-height: 1.5;
+      }
+
+      .resume {
+        align-self: flex-start;
+        padding: 0.5rem 1rem;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background-color: var(--accent);
+        color: var(--bg-primary);
+        transition: background-color var(--transition-duration), border-color var(--transition-duration), color var(--transition-duration);
+      }
+
+      .resume:hover, .resume:focus-visible {
+        border-color: var(--accent);
+        background-color: var(--bg-primary);
+        color: var(--accent);
+      }
+    }
+
+    > .headshot {
+      border-radius: var(--radius);
+      aspect-ratio: 1 / 1;
+      width: min(300px, 100%);
+      border: 2px solid var(--text-primary);
+      object-fit: cover;
+      outline: 2px solid var(--accent);
+      outline-offset: 8px;
+    }
+  }
+}

@@ -1,11 +1,12 @@
 import ProjectItem from './ProjectItem';
 import projects from '../data/projects';
+import styles from './Projects.module.css';
 
 function Projects() {
   return (
     <section id="projects">
-      <h2>Projects</h2>
-      <ul className="project-list">
+      <h2>Selected Projects</h2>
+      <ul className={styles['project-list']}>
         {projects.map(project => (
           <li key={project.projectName}>
             <ProjectItem

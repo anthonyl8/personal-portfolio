@@ -1,0 +1,13 @@
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+
+  > li {
+    flex: 1 1 20rem;
+    max-width: 28rem;
+    min-width: 0;
+    display: grid;
+  }
+}
