@@ -1,0 +1,65 @@
+.container {
+  width: 100%;
+  overflow: hidden;
+
+  .button {
+    border-radius: var(--radius);
+    border: 1px solid var(--line);
+    background-color: transparent;
+    color: var(--text-muted);
+    margin-bottom: 1rem;
+    margin-left: auto;
+    display: block;
+    min-height: 32px;
+    min-width: 32px;
+  }
+
+  .button:hover, .button:focus-visible {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .tech-marquee {
+    display: flex;
+    width: max-content;
+    animation: marquee-content 60s linear infinite;
+
+    &:hover, &.paused {
+      animation-play-state: paused;
+    }
+
+    .group {
+      display: flex;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .button {
+      display: none;
+    }
+
+    .group {
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+    }
+
+    .group:last-child {
+      display: none;
+    }
+
+    .tech-marquee {
+      animation: none;
+      width: 100%;
+    }
+  }
+}
+
+@keyframes marquee-content {
+  from {
+    transform: translateX(0%);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}

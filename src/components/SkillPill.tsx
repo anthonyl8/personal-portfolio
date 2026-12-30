@@ -1,7 +1,10 @@
-function SkillPill({ skill, img }: { skill: string; img: string; }) {
+import type { IconType } from 'react-icons/lib';
+import styles from './SkillPill.module.css';
+
+function SkillPill({ icon: Icon, skill }: { icon: IconType; skill: string; }) {
   return (
-    <div className="skill-pill">
-      <img src={img} alt=""/>
+    <div className={styles['skill-pill']}>
+      <Icon size={40} aria-hidden="true" />
       {skill}
     </div>
   );

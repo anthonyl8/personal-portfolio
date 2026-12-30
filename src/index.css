@@ -3,31 +3,45 @@
 }
 
 :root {
-  --bg-primary: #0a1428;
-  --bg-secondary: #132f5e;
+  --bg-primary: #082a66;
+  --bg-secondary: #0b3d91;
   --text-primary: #f4f7ff;
   --text-muted: #b4c3df;
-  --text-clickable: #7cc4ff;
-  --bg-navbar: #081020;
-  --bg-card: #152a4d;
-  --border-navbar: #33507f;
+  --accent: #ffb454;
+  --bg-navbar: #082a66;
+  --bg-experience-card: #ffffff0d;
+  --bg-project-card: #152a4d;
+  --line: #ffffff55;
+  --line-faint: #ffffff30;
+  --grid-line: #ffffff14;
+  --radius: 2px;
+  --transition-duration: 0.3s;
+  --lift: -5px;
+  --gap-small: 5px;
+  --corner-offset: -4px;
   --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Menlo, monospace;
   --nav-height: 5rem;
+  --text-label: 0.875rem;
+  --text-title: 1.25rem;
 }
 
 body {
-  background: linear-gradient(-45deg, var(--bg-primary) 20%, var(--bg-secondary) 80%);
+  background: linear-gradient(var(--grid-line) 1px, transparent 1px) 0 0 / 100% 1.5rem, linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) 0 / 1.5rem 100%,linear-gradient(-45deg, var(--bg-primary) 20%, var(--bg-secondary) 80%);
   color: var(--text-primary);
   font-family: var(--sans);
   min-height: 100vh;
   margin: 0;
   display: flex;
   flex-direction: column;
-  align-items: center;
 }
 
 h1, h2, h3, h4, p, a, span {
   margin: 0;
+}
+
+h3 {
+  font-size: var(--text-title);
 }
 
 a {
@@ -36,22 +50,35 @@ a {
   cursor: pointer;
 }
 
-section, hr {
-  margin-block: 40px;
-  margin-inline: auto;
-  max-width: 1000px;
-  width: calc(100% - 80px);
-}
-
-main:focus {
-  outline: none;
-}
-
 section {
   display: flex;
   flex-direction: column;
   gap: 25px;
   scroll-margin-top: calc(var(--nav-height) + 1rem);
+  margin-block: 40px;
+  margin-inline: auto;
+  max-width: 1000px;
+  width: calc(100% - 80px);
+
+  > h2 {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-family: var(--mono);
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: var(--text-label);
+  }
+
+  > h2::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid var(--line);
+  }
+}
+
+main:focus {
+  outline: none;
 }
 
 ul {
@@ -59,115 +86,3 @@ ul {
   padding: 0;
   margin: 0;
 }
-
-/* :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
-
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
-
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-}
-
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
-}
-
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
-p {
-  margin: 0;
-}
-
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
-}
-
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
-} */

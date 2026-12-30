@@ -1,0 +1,41 @@
+@media (max-width: 56rem) {
+  .description {
+    min-width: 0;
+  }
+
+  .dates {
+    white-space: nowrap;
+  }
+}
+
+.logo {
+  grid-area: logo;
+  width: 75px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+  border: 2px solid var(--text-primary);
+}
+
+.company-info {
+  grid-area: company-info;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap-small);
+
+  > .role-info {
+    font-style: italic;
+  }
+}
+
+.description {
+  grid-area: description;
+}
+
+.dates {
+  grid-area: dates;
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: var(--text-label);
+}

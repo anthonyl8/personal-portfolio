@@ -1,0 +1,13 @@
+.skill-pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-small);
+  margin-right: 1rem;
+  font-size: var(--text-label);
+  font-family: var(--mono);
+
+  @media (prefers-reduced-motion: reduce) {
+    margin-right: 0;
+  }
+}

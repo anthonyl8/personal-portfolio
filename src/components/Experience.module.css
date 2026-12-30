@@ -1,0 +1,31 @@
+.experience-list {
+  display: grid;
+  grid-template-columns: auto minmax(0, 20ch) 1fr auto;
+  gap: 1rem;
+
+  > .experience-item {
+    padding: 1rem;
+    grid-column: 1 / -1;
+    align-items: center;
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: subgrid;
+    grid-template-areas: "logo company-info description dates";
+    border: 1px solid var(--line-faint);
+    background-color: var(--bg-experience-card); 
+    border-radius: var(--radius);
+
+    @media (max-width: 56rem) {
+      grid-template-areas: 
+        "logo company-info . dates"
+        "description description description description";
+    }
+
+    @media (max-width: 32rem) {
+      grid-template-areas: 
+        "logo company-info company-info company-info"
+        "description description description description"
+        "dates dates dates dates";
+    }
+  }
+}

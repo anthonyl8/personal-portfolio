@@ -1,7 +1,9 @@
+import styles from './Navbar.module.css';
+
 function Navbar() {
   return (
     <nav>
-      <ul className="navbar">
+      <ul className={styles.navbar}>
         <li>
           <a href="#hero">Home</a>
         </li>
